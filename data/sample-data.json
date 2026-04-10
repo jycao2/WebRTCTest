@@ -1,0 +1,74 @@
+[
+  {
+    "id": "jd-1",
+    "name": "Apple iPhone 15 Pro",
+    "price": 7999,
+    "sales": 12500,
+    "rating": 4.8,
+    "store": "Apple Official Store",
+    "platform": "jd",
+    "url": "https://jd.com/iphone15",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Apple%20iPhone%2015%20Pro%20product%20photo&image_size=square",
+    "crawledAt": "2026-04-10T00:00:00Z"
+  },
+  {
+    "id": "taobao-1",
+    "name": "Apple iPhone 15 Pro",
+    "price": 7899,
+    "sales": 8900,
+    "rating": 4.7,
+    "store": "Taobao Apple Store",
+    "platform": "taobao",
+    "url": "https://taobao.com/iphone15",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Apple%20iPhone%2015%20Pro%20on%20Taobao&image_size=square",
+    "crawledAt": "2026-04-10T00:00:00Z"
+  },
+  {
+    "id": "pinduoduo-1",
+    "name": "Apple iPhone 15 Pro",
+    "price": 7799,
+    "sales": 6500,
+    "rating": 4.6,
+    "store": "Pinduoduo Apple Store",
+    "platform": "pinduoduo",
+    "url": "https://pinduoduo.com/iphone15",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Apple%20iPhone%2015%20Pro%20on%20Pinduoduo&image_size=square",
+    "crawledAt": "2026-04-10T00:00:00Z"
+  },
+  {
+    "id": "jd-2",
+    "name": "MacBook Pro 14-inch",
+    "price": 12999,
+    "sales": 4500,
+    "rating": 4.9,
+    "store": "Apple Official Store",
+    "platform": "jd",
+    "url": "https://jd.com/macbook",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=MacBook%20Pro%2014-inch%20product%20photo&image_size=square",
+    "crawledAt": "2026-04-10T00:00:00Z"
+  },
+  {
+    "id": "taobao-2",
+    "name": "MacBook Pro 14-inch",
+    "price": 12899,
+    "sales": 3200,
+    "rating": 4.8,
+    "store": "Taobao Apple Store",
+    "platform": "taobao",
+    "url": "https://taobao.com/macbook",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=MacBook%20Pro%2014-inch%20on%20Taobao&image_size=square",
+    "crawledAt": "2026-04-10T00:00:00Z"
+  },
+  {
+    "id": "pinduoduo-2",
+    "name": "MacBook Pro 14-inch",
+    "price": 12799,
+    "sales": 2100,
+    "rating": 4.7,
+    "store": "Pinduoduo Apple Store",
+    "platform": "pinduoduo",
+    "url": "https://pinduoduo.com/macbook",
+    "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=MacBook%20Pro%2014-inch%20on%20Pinduoduo&image_size=square",
+    "crawledAt": "2026-04-10T00:00:00Z"
+  }
+]
